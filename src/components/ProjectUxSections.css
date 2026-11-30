@@ -1,0 +1,95 @@
+.project-ux-documentation {
+  width: 100%;
+  padding: 110px 4vw 130px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #070707 0%, #0b0b0d 100%);
+  border-top: 1px solid rgba(255,255,255,.08);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  color: #fff;
+}
+.project-ux-heading, .project-ux-block {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.project-ux-heading { padding-bottom: 75px; }
+.project-ux-heading h2 {
+  margin: 0 0 18px;
+  font: 500 clamp(42px, 6vw, 76px)/.98 Arial, sans-serif;
+  letter-spacing: -4px;
+}
+.project-ux-heading > p, .project-ux-block-heading > p {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255,255,255,.5);
+  font: 14px/1.8 Arial, sans-serif;
+}
+.project-ux-block { padding: 65px 0; border-top: 1px solid rgba(255,255,255,.1); }
+.project-ux-block-heading { margin-bottom: 32px; }
+.project-ux-block-heading > span, .project-ux-kicker {
+  display: block;
+  margin-bottom: 15px;
+  color: rgba(255,255,255,.38);
+  font: 600 9px/1.4 Arial, sans-serif;
+  letter-spacing: 2px;
+}
+.project-ux-block-heading h3 {
+  margin: 0 0 18px;
+  font: 500 clamp(34px, 4.5vw, 56px)/1 Arial, sans-serif;
+  letter-spacing: -2.5px;
+}
+.project-ux-system { display: grid; grid-template-columns: 1.2fr .8fr; gap: 14px; }
+.project-ux-panel, .project-ux-ia-step, .project-ux-persona, .project-ux-flow, .project-ux-result {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px;
+  background: rgba(255,255,255,.025);
+}
+.project-ux-swatches { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 12px; }
+.project-ux-swatch { min-width: 0; }
+.project-ux-swatch-color { display: block; width: 100%; height: 70px; margin-bottom: 12px; border-radius: 9px; border: 1px solid rgba(255,255,255,.12); }
+.project-ux-swatch strong, .project-ux-swatch small { display: block; overflow-wrap: anywhere; }
+.project-ux-swatch strong { font: 12px Arial,sans-serif; color: rgba(255,255,255,.8); }
+.project-ux-swatch small, .project-ux-panel small { margin-top: 5px; color: rgba(255,255,255,.38); font: 10px Arial,sans-serif; }
+.project-ux-type-sample { margin: 2px 0 10px; font: 500 66px/.9 Arial,sans-serif; letter-spacing: -5px; }
+.project-ux-panel p { margin: 0 0 12px; color: rgba(255,255,255,.65); font: 13px/1.8 Arial,sans-serif; }
+.project-ux-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-ux-tags span { padding: 9px 11px; border: 1px solid rgba(255,255,255,.12); border-radius: 99px; color: rgba(255,255,255,.62); font: 11px Arial,sans-serif; }
+.project-ux-ia-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.project-ux-step-number { color: rgba(255,255,255,.35); font: 10px Arial,sans-serif; letter-spacing: 2px; }
+.project-ux-ia-step h4 { margin: 25px 0 18px; font: 500 20px Arial,sans-serif; }
+.project-ux-ia-step ul, .project-ux-persona-column ul { margin: 0; padding: 0; list-style: none; }
+.project-ux-ia-step li, .project-ux-persona-column li { padding: 9px 0; border-top: 1px solid rgba(255,255,255,.08); color: rgba(255,255,255,.55); font: 12px/1.6 Arial,sans-serif; }
+.project-ux-flow { margin-top: 14px; }
+.project-ux-flow p, .project-ux-result p { margin: 0; color: rgba(255,255,255,.75); font: 14px/1.8 Arial,sans-serif; }
+.project-ux-persona { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 26px; }
+.project-ux-persona-title h4 { margin: 8px 0 14px; font: 500 28px/1.15 Arial,sans-serif; letter-spacing: -1px; }
+.project-ux-persona-note { color: rgba(255,255,255,.35); font: 10px Arial,sans-serif; letter-spacing: 1px; text-transform: uppercase; }
+.project-ux-persona-column h5 { margin: 4px 0 15px; font: 500 14px Arial,sans-serif; }
+.project-ux-persona-friction { grid-column: 1/-1; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.1); }
+.project-ux-persona-friction p { margin: 0; color: rgba(255,255,255,.6); font: 13px/1.7 Arial,sans-serif; }
+.project-ux-decisions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 30px; }
+.project-ux-decision { display: grid; grid-template-columns: 38px 1fr; gap: 14px; padding: 22px 0; border-top: 1px solid rgba(255,255,255,.1); }
+.project-ux-decision span { color: rgba(255,255,255,.35); font: 10px Arial,sans-serif; letter-spacing: 1px; }
+.project-ux-decision p { margin: 0; color: rgba(255,255,255,.65); font: 13px/1.8 Arial,sans-serif; }
+.project-ux-result { margin-top: 24px; background: rgba(255,255,255,.045); }
+@media (max-width: 900px) {
+  .project-ux-system { grid-template-columns: 1fr; }
+  .project-ux-ia-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-ux-persona { grid-template-columns: 1fr 1fr; }
+  .project-ux-persona-title { grid-column: 1/-1; }
+}
+@media (max-width: 600px) {
+  .project-ux-documentation { padding: 75px 20px 85px; }
+  .project-ux-heading { padding-bottom: 45px; }
+  .project-ux-heading h2 { letter-spacing: -2px; }
+  .project-ux-block { padding: 45px 0; }
+  .project-ux-block-heading h3 { letter-spacing: -1.5px; }
+  .project-ux-panel, .project-ux-ia-step, .project-ux-persona, .project-ux-flow, .project-ux-result { padding: 20px; }
+  .project-ux-swatches { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-ux-swatch-color { height: 54px; }
+  .project-ux-ia-grid, .project-ux-persona, .project-ux-decisions { grid-template-columns: 1fr; }
+  .project-ux-persona-title, .project-ux-persona-friction { grid-column: auto; }
+  .project-ux-persona-friction { padding-top: 20px; }
+}
