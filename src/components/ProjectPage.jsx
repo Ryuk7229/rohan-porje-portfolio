@@ -13,7 +13,7 @@ const ProjectPage = () => {
   const { slug } = useParams();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "instant" });
+    window.scrollTo({ top: 0, behavior: "auto" });
   }, [slug]);
 
   const project = getProjectBySlug(slug);
