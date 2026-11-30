@@ -36,7 +36,6 @@ const ProjectPage = () => {
   const previousProject = currentIndex > 0 ? allProjects[currentIndex - 1] : null;
   const nextProject = currentIndex < allProjects.length - 1 ? allProjects[currentIndex + 1] : null;
   const sections = project.sections || [];
-  const heroMedia = project.heroVideo || project.heroImage;
   const projectNumber = String(currentIndex + 1).padStart(2, "0");
   const totalProjects = String(allProjects.length).padStart(2, "0");
 
