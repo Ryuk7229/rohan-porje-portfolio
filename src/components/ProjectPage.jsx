@@ -1,7 +1,12 @@
 import React, { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 
-import { getProjectBySlug, getAllProjects } from "../data/projects";
+import {
+  getProjectBySlug,
+  getAllProjects,
+  projectFrameworks,
+  caseStudyEnhancements,
+} from "../data/projects";
 
 import "./ProjectPage.css";
 
@@ -17,6 +22,8 @@ const ProjectPage = () => {
 
   const project = getProjectBySlug(slug);
   const allProjects = getAllProjects();
+  const framework = projectFrameworks[project?.slug];
+  const enhancement = caseStudyEnhancements[project?.slug];
 
   if (!project) {
     return (
@@ -173,6 +180,282 @@ const ProjectPage = () => {
           </div>
         </div>
       </section>
+
+      {/* =====================================================
+          EXPERIENCE STRATEGY: PERSONA, IA, APPROACH & SYSTEM
+      ====================================================== */}
+
+      {framework && (
+        <section className="project-strategy-section">
+          <div className="project-strategy-heading">
+            <span className="project-section-label">
+              THE THINKING BEHIND THE EXPERIENCE
+            </span>
+            <h2>
+              From user needs
+              <br />
+              to interface decisions.
+            </h2>
+            <p>
+              How the audience, structure and visual language shaped this
+              project.
+            </p>
+          </div>
+
+          <div className="project-strategy-block project-persona-block">
+            <div className="project-strategy-intro">
+              <span className="project-section-label">03 — USER PERSONA</span>
+              <h3>{framework.persona.name}</h3>
+              <span className="project-strategy-tag">
+                {framework.persona.type}
+              </span>
+              <p>{framework.persona.summary}</p>
+            </div>
+            <div className="project-persona-columns">
+              <div>
+                <h4>Goals</h4>
+                <ul>
+                  {framework.persona.goals.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h4>Needs</h4>
+                <ul>
+                  {framework.persona.needs.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h4>Frictions</h4>
+                <ul>
+                  {framework.persona.friction.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="project-strategy-block project-ia-block">
+            <div className="project-strategy-intro">
+              <span className="project-section-label">
+                04 — INFORMATION ARCHITECTURE
+              </span>
+              <h3>Make every next step clear.</h3>
+              <p>{framework.ia.intro}</p>
+            </div>
+            <div className="project-ia-groups">
+              {framework.ia.groups.map((group, index) => (
+                <div className="project-ia-group" key={group.title}>
+                  <span className="project-ia-index">0{index + 1}</span>
+                  <h4>{group.title}</h4>
+                  <ul>
+                    {group.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <div className="project-journey">
+              <span>CORE USER JOURNEY</span>
+              <p>{framework.ia.journey}</p>
+            </div>
+          </div>
+
+          {enhancement && (
+            <>
+              <div className="project-strategy-block project-problem-block">
+                <div className="project-strategy-intro">
+                  <span className="project-section-label">
+                    05 — PROBLEM & OBJECTIVES
+                  </span>
+                  <h3>What needed to become easier?</h3>
+                  <p>{enhancement.problem}</p>
+                  <p className="project-evidence-note">
+                    {enhancement.evidenceNote}
+                  </p>
+                </div>
+                <div className="project-enhancement-content">
+                  <div className="project-enhancement-panel">
+                    <span>PROJECT OBJECTIVES</span>
+                    <ul>
+                      {enhancement.objectives.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="project-enhancement-panel">
+                    <span>KEY USER INSIGHTS</span>
+                    <ul>
+                      {enhancement.insights.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="project-strategy-block project-decisions-block">
+                <div className="project-strategy-intro">
+                  <span className="project-section-label">
+                    06 — DESIGN DECISIONS
+                  </span>
+                  <h3>Every choice solves a problem.</h3>
+                  <p>
+                    Key interface decisions, with the user need and design
+                    rationale behind each one.
+                  </p>
+                </div>
+                <div className="project-decision-list">
+                  {enhancement.decisions.map((item, index) => (
+                    <article className="project-decision-card" key={item.title}>
+                      <span>0{index + 1}</span>
+                      <div>
+                        <h4>{item.title}</h4>
+                        <p>{item.rationale}</p>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+
+              <div className="project-strategy-block project-responsive-block">
+                <div className="project-strategy-intro">
+                  <span className="project-section-label">
+                    07 — RESPONSIVE EXPERIENCE
+                  </span>
+                  <h3>Designed for every context.</h3>
+                  <p>
+                    Responsive considerations that protect the core task across
+                    screen sizes.
+                  </p>
+                </div>
+                <div className="project-responsive-list">
+                  {enhancement.responsive.map((item, index) => (
+                    <div className="project-responsive-item" key={item}>
+                      <span>0{index + 1}</span>
+                      <p>{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="project-strategy-block project-outcome-block">
+                <div className="project-strategy-intro">
+                  <span className="project-section-label">
+                    08 — OUTCOME & REFLECTION
+                  </span>
+                  <h3>What the experience is designed to achieve.</h3>
+                </div>
+                <div className="project-outcome-content">
+                  <p>{enhancement.outcome}</p>
+                  <span>QUALITATIVE DESIGN INTENT — NOT A MEASURED KPI</span>
+                </div>
+              </div>
+            </>
+          )}
+
+          <div className="project-strategy-block project-approach-block">
+            <div className="project-strategy-intro">
+              <span className="project-section-label">
+                09 — DESIGN APPROACH
+              </span>
+              <h3>Decisions with a reason.</h3>
+              <p>
+                The principles that translated the project goals into practical
+                interface choices.
+              </p>
+            </div>
+            <div className="project-approach-list">
+              {framework.approach.map((item, index) => (
+                <article className="project-approach-item" key={item.title}>
+                  <span>0{index + 1}</span>
+                  <div>
+                    <h4>{item.title}</h4>
+                    <p>{item.text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          <div className="project-strategy-block project-system-block">
+            <div className="project-strategy-intro">
+              <span className="project-section-label">10 — DESIGN SYSTEM</span>
+              <h3>A consistent visual language.</h3>
+              <p>{framework.system.note}</p>
+            </div>
+            <div className="project-system-content">
+              <div className="project-palette-grid">
+                {framework.system.palette.map((swatch) => (
+                  <div className="project-swatch" key={swatch.name}>
+                    <span
+                      className="project-swatch-color"
+                      style={{ backgroundColor: swatch.value }}
+                    />
+                    <strong>{swatch.name}</strong>
+                    <code>{swatch.value}</code>
+                    <small>{swatch.use}</small>
+                  </div>
+                ))}
+              </div>
+              <div className="project-system-details">
+                <div className="project-system-typography">
+                  <span>TYPOGRAPHY — LIVE SITE CSS SNAPSHOT</span>
+                  <p className="project-system-type-note">
+                    {framework.system.type}
+                  </p>
+                  <div className="project-type-table-wrap">
+                    <table className="project-type-table">
+                      <thead>
+                        <tr>
+                          <th>Element</th>
+                          <th>Font family</th>
+                          <th>Size</th>
+                          <th>Weight</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {framework.system.typography.map((item) => (
+                          <tr key={item.role}>
+                            <td>{item.role}</td>
+                            <td>
+                              <code>{item.font}</code>
+                              {item.note && <small>{item.note}</small>}
+                            </td>
+                            <td>{item.size}</td>
+                            <td>{item.weight}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div>
+                  <span>CORE COMPONENTS</span>
+                  <ul>
+                    {framework.system.components.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <span>SYSTEM PRINCIPLES</span>
+                  <ul>
+                    {framework.system.principles.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* =====================================================
           CASE STUDY SECTIONS

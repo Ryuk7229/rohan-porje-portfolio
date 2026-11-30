@@ -778,4 +778,1174 @@ export const getAllProjects = () => {
   return projects;
 };
 
+/* ============================================================
+   PROJECT STRATEGY CONTENT
+   Representative personas and reconstructed design direction.
+   These are portfolio presentation frameworks, not claims of
+   independently validated user research or original token files.
+============================================================ */
+export const projectFrameworks = {
+  "chrysler-pacifica": {
+    persona: {
+      name: "The considered family buyer",
+      type: "Representative audience profile",
+      summary:
+        "A household decision-maker researching a family vehicle across several visits and devices.",
+      goals: [
+        "Understand seating, safety, comfort and storage at a glance",
+        "Compare trims and available features confidently",
+        "Move easily from online research to a dealer conversation",
+      ],
+      needs: [
+        "Clear, comparable vehicle information",
+        "Useful imagery and feature explanations",
+        "Visible routes to pricing, offers and dealer support",
+      ],
+      friction: [
+        "Dense specifications can be difficult to scan",
+        "Large media can slow mobile browsing",
+        "Important purchase actions can become buried in brand content",
+      ],
+    },
+    ia: {
+      intro:
+        "Organise the showroom around the questions a family buyer needs to answer, then connect exploration to the next ownership step.",
+      groups: [
+        {
+          title: "Discover",
+          items: [
+            "Homepage and brand story",
+            "Pacifica overview",
+            "Key features and highlights",
+          ],
+        },
+        {
+          title: "Evaluate",
+          items: [
+            "Trim and package details",
+            "Specifications and hybrid information",
+            "Gallery and feature exploration",
+          ],
+        },
+        {
+          title: "Take action",
+          items: [
+            "Build and price",
+            "Offers and incentives",
+            "Find a dealer / request information",
+          ],
+        },
+      ],
+      journey:
+        "Homepage → Pacifica overview → Compare trims and features → Build and price → Dealer / enquiry",
+    },
+    approach: [
+      {
+        title: "Lead with the vehicle",
+        text: "Use confident automotive imagery and clear feature storytelling to establish desirability before introducing detailed specifications.",
+      },
+      {
+        title: "Make comparison easier",
+        text: "Group trim, package and feature information into predictable patterns that support scanning and evaluation.",
+      },
+      {
+        title: "Connect research to action",
+        text: "Keep build-and-price, offers and dealer pathways visible at relevant decision points.",
+      },
+      {
+        title: "Design for real-world performance",
+        text: "Use responsive layouts, reusable components and considered media handling across devices.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. The sampled H1 and H2 both report 14px; this may reflect the selected elements rather than the full display type scale. The link blue may be a browser-default link style.",
+      palette: [
+        {
+          name: "Black",
+          value: "#000000",
+          use: "Body text and button text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "H1 and paragraph text on dark surfaces",
+        },
+        {
+          name: "Link blue",
+          value: "#0000EE",
+          use: "Computed hyperlink colour; verify against brand guidelines",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: "Roboto",
+          size: "14px",
+          weight: "400",
+        },
+        {
+          role: "H1 — main heading",
+          font: "Roboto",
+          size: "14px",
+          weight: "700",
+          note: "Computed style from the sampled H1",
+        },
+        {
+          role: "H2 — section heading",
+          font: "Roboto",
+          size: "14px",
+          weight: "700",
+        },
+        {
+          role: "Paragraph",
+          font: "Roboto",
+          size: "14px",
+          weight: "400",
+        },
+        {
+          role: "Link",
+          font: "Roboto",
+          size: "14px",
+          weight: "400",
+        },
+        {
+          role: "Button",
+          font: "Roboto",
+          size: "14px",
+          weight: "400",
+        },
+      ],
+      type: "Roboto throughout the sampled interface: 14px regular body, 14px bold sampled headings, and 14px regular links and buttons.",
+      components: [
+        "Vehicle cards and trim selectors",
+        "Feature and specification rows",
+        "Image galleries",
+        "Primary and secondary actions",
+        "Dealer and enquiry pathways",
+      ],
+      principles: [
+        "Strong vehicle-led imagery",
+        "Clear product information",
+        "Responsive content hierarchy",
+        "Accessible contrast and focus states",
+      ],
+    },
+  },
+  beyerdynamic: {
+    persona: {
+      name: "The detail-driven audio professional",
+      type: "Representative audience profile",
+      summary:
+        "An audio professional or enthusiast evaluating equipment where sound quality, technical fit and build matter.",
+      goals: [
+        "Find equipment for a specific studio, stage or listening need",
+        "Compare technical specifications and product variants",
+        "Trust the quality and heritage behind the product",
+      ],
+      needs: [
+        "Audience-relevant product discovery",
+        "Scannable technical information",
+        "Clear support and product guidance",
+      ],
+      friction: [
+        "A broad catalogue can feel overwhelming",
+        "Different audiences need different entry points",
+        "Technical detail can compete with product storytelling",
+      ],
+    },
+    ia: {
+      intro:
+        "Use audience and product category as complementary ways into a global catalogue, with consistent paths from discovery to product evaluation.",
+      groups: [
+        {
+          title: "Explore by audience",
+          items: [
+            "Studio and broadcast",
+            "Stage and live performance",
+            "Consumer audio",
+            "Business and conferencing",
+          ],
+        },
+        {
+          title: "Explore by product",
+          items: [
+            "Headphones",
+            "Microphones",
+            "Wireless systems",
+            "Conference solutions",
+          ],
+        },
+        {
+          title: "Build confidence",
+          items: [
+            "Product detail and specifications",
+            "Brand heritage and craftsmanship",
+            "Support and contact",
+          ],
+        },
+      ],
+      journey:
+        "Audience or category → Product listing → Filter / compare → Product detail → Support or purchase pathway",
+    },
+    approach: [
+      {
+        title: "Respect the craft",
+        text: "Translate the brand's engineering heritage into a precise, restrained visual language.",
+      },
+      {
+        title: "Separate needs without fragmenting the brand",
+        text: "Give professionals, consumers and business buyers relevant navigation while retaining shared patterns.",
+      },
+      {
+        title: "Balance emotion and evidence",
+        text: "Pair immersive product imagery with scannable specifications and practical product information.",
+      },
+      {
+        title: "Create repeatable page patterns",
+        text: "Use consistent product, category and editorial structures to support a large global catalogue.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. MontRegular and MontBold are the exact computed font-family names. The H1 selector was not found in the sampled page.",
+      palette: [
+        {
+          name: "Black",
+          value: "#000000",
+          use: "Default body text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "Page background and sampled H2 / paragraph text",
+        },
+        {
+          name: "Link colour",
+          value: "rgba(3, 3, 23, 0.333)",
+          use: "Computed link text; translucent",
+        },
+        {
+          name: "Button text",
+          value: "rgba(0, 0, 0, 0.26)",
+          use: "Computed button text; translucent",
+        },
+        {
+          name: "Button surface",
+          value: "rgba(0, 0, 0, 0.12)",
+          use: "Computed button background; translucent",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: 'MontRegular, "MontRegular Fallback"',
+          size: "17.52px",
+          weight: "400",
+        },
+        {
+          role: "H1 — main heading",
+          font: 'MontBold, "MontBold Fallback"',
+          size: "50px",
+          weight: "400",
+        },
+        {
+          role: "H2 — section heading",
+          font: 'MontBold, "MontBold Fallback"',
+          size: "50px",
+          weight: "400",
+        },
+        {
+          role: "Paragraph",
+          font: 'MontRegular, "MontRegular Fallback"',
+          size: "16px",
+          weight: "400",
+        },
+        {
+          role: "Link",
+          font: 'MontRegular, "MontRegular Fallback"',
+          size: "14.76px",
+          weight: "400",
+        },
+        {
+          role: "Button",
+          font: 'MontRegular, "MontRegular Fallback"',
+          size: "14.88px",
+          weight: "500",
+        },
+      ],
+      type: "MontRegular for body copy and utility text; MontBold for section headings. Preserve the exact Mont font-family names and fallback stacks.",
+      components: [
+        "Audience and product navigation",
+        "Product cards",
+        "Specification tables",
+        "Category filters",
+        "Comparison patterns",
+        "Support links",
+      ],
+      principles: [
+        "Precision over decoration",
+        "Product-first imagery",
+        "Consistent technical information",
+        "Clear global navigation",
+      ],
+    },
+  },
+  "symphony-air-cooler": {
+    persona: {
+      name: "The practical cooling researcher",
+      type: "Representative audience profile",
+      summary:
+        "A homeowner or facilities buyer trying to match a cooling product to a room, space or operating need.",
+      goals: [
+        "Identify the right cooler category for the space",
+        "Compare capacity, coverage and useful features",
+        "Understand the difference between models before contacting or buying",
+      ],
+      needs: [
+        "Simple category entry points",
+        "Comparable specifications",
+        "Guidance that translates technical features into everyday benefits",
+      ],
+      friction: [
+        "A wide product range makes browsing difficult",
+        "Specifications are hard to compare in isolation",
+        "Home and industrial buyers have different decision criteria",
+      ],
+    },
+    ia: {
+      intro:
+        "Structure discovery around the cooling context first, then let visitors narrow by product family and compare relevant specifications.",
+      groups: [
+        {
+          title: "Choose your space",
+          items: ["Home", "Office and commercial", "Factory and warehouse"],
+        },
+        {
+          title: "Explore products",
+          items: [
+            "Personal and tower coolers",
+            "Room and desert coolers",
+            "Smart coolers",
+            "Commercial and industrial systems",
+          ],
+        },
+        {
+          title: "Evaluate",
+          items: [
+            "Product specifications",
+            "Features and benefits",
+            "Model comparison",
+            "Enquiry / purchase path",
+          ],
+        },
+      ],
+      journey:
+        "Space or need → Product category → Filter models → Compare specifications → Product detail → Purchase / enquiry",
+    },
+    approach: [
+      {
+        title: "Start with the buying context",
+        text: "Frame product discovery around home, office and industrial needs rather than exposing the full catalogue at once.",
+      },
+      {
+        title: "Translate specifications",
+        text: "Present room coverage, tank capacity and feature information in clear, comparable formats.",
+      },
+      {
+        title: "Build a scalable visual language",
+        text: "Create reusable product, category, filter and comparison patterns for a growing portfolio.",
+      },
+      {
+        title: "Support every screen size",
+        text: "Keep key product information and actions accessible on mobile as well as desktop.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. Font-family values are Museo Sans 500 and Museo Sans 700; the additional system fallback stack is omitted here for readability.",
+      palette: [
+        {
+          name: "Symphony blue",
+          value: "#1172B8",
+          use: "Primary H1 and H2 headings",
+        },
+        {
+          name: "Lime green",
+          value: "#B1CB32",
+          use: "Computed button text / accent",
+        },
+        {
+          name: "Black",
+          value: "#000000",
+          use: "Body and paragraph text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "Main page background",
+        },
+        {
+          name: "Link blue",
+          value: "#0D6EFD",
+          use: "Hyperlinks",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: "Museo Sans 500",
+          size: "18px",
+          weight: "400",
+        },
+        {
+          role: "H1 — main heading",
+          font: "Museo Sans 700",
+          size: "40px",
+          weight: "600",
+        },
+        {
+          role: "H2 — section heading",
+          font: "Museo Sans 700",
+          size: "30px",
+          weight: "600",
+        },
+        {
+          role: "Paragraph",
+          font: "Museo Sans 500",
+          size: "18px",
+          weight: "400",
+        },
+        {
+          role: "Link",
+          font: "Museo Sans 500",
+          size: "18px",
+          weight: "400",
+        },
+        {
+          role: "Button",
+          font: "Museo Sans 500",
+          size: "18px",
+          weight: "400",
+        },
+      ],
+      type: "Museo Sans 700 for headings and Museo Sans 500 for body copy, links and buttons.",
+      components: [
+        "Product category tiles",
+        "Product cards",
+        "Specification highlights",
+        "Comparison tables",
+        "Feature sections",
+        "Enquiry actions",
+      ],
+      principles: [
+        "Clarity for first-time buyers",
+        "Consistent product metadata",
+        "Reusable catalogue patterns",
+        "Responsive product imagery",
+      ],
+    },
+  },
+  soulinaire: {
+    persona: {
+      name: "The experience-led host",
+      type: "Representative audience profile",
+      summary:
+        "A private or corporate host looking for a premium food and hospitality partner for a meaningful occasion.",
+      goals: [
+        "Understand the quality and style of the experience",
+        "Explore catering formats and relevant locations",
+        "Reach the right team to discuss a bespoke requirement",
+      ],
+      needs: [
+        "Atmospheric food and event imagery",
+        "Clear service and location information",
+        "A reassuring, personal enquiry path",
+      ],
+      friction: [
+        "Multiple offerings can be difficult to distinguish",
+        "A generic catalogue can weaken a premium impression",
+        "Visitors may not know which contact suits their event",
+      ],
+    },
+    ia: {
+      intro:
+        "Present the brand as one connected hospitality world, while giving each service, venue and collaboration a clear destination.",
+      groups: [
+        {
+          title: "Discover the brand",
+          items: [
+            "Soulinaire story",
+            "Culinary philosophy",
+            "Hospitality and service approach",
+          ],
+        },
+        {
+          title: "Explore experiences",
+          items: [
+            "Outdoor and event catering",
+            "Restaurant / dining",
+            "Culinary collaborations",
+          ],
+        },
+        {
+          title: "Plan a visit or event",
+          items: [
+            "Location-specific information",
+            "Experience details and imagery",
+            "Enquiry and contact",
+          ],
+        },
+      ],
+      journey:
+        "Homepage → Experience type → Service / location detail → Relevant imagery and information → Enquiry",
+    },
+    approach: [
+      {
+        title: "Make the experience tangible",
+        text: "Use food, setting and occasion imagery to communicate atmosphere before asking visitors to read long descriptions.",
+      },
+      {
+        title: "Keep the brand calm and considered",
+        text: "Use generous space, refined typography and a warm visual tone to express premium hospitality.",
+      },
+      {
+        title: "Clarify the different offerings",
+        text: "Give catering, restaurant and collaboration experiences distinct but related content pathways.",
+      },
+      {
+        title: "Make enquiry feel personal",
+        text: "Guide visitors to the right contact based on service and location.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. The sampled page uses both Muli and Mulish naming, retained exactly as reported. The button background was transparent in the sampled state.",
+      palette: [
+        {
+          name: "Burgundy",
+          value: "#953637",
+          use: "Computed H2 heading colour",
+        },
+        {
+          name: "Black",
+          value: "#000000",
+          use: "Body and paragraph text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "Page background and H1 text",
+        },
+        {
+          name: "Link blue",
+          value: "#007BFF",
+          use: "Computed hyperlink colour",
+        },
+        {
+          name: "Button text",
+          value: "rgba(0, 0, 0, 0.8)",
+          use: "Computed button text; sampled background is transparent",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: "Mulish, sans-serif",
+          size: "24px",
+          weight: "400",
+        },
+        {
+          role: "H1 — main heading",
+          font: '"IM Fell French Canon"',
+          size: "55.6px",
+          weight: "100",
+        },
+        {
+          role: "H2 — section heading",
+          font: "Muli",
+          size: "50.4px",
+          weight: "600",
+        },
+        {
+          role: "Paragraph",
+          font: "Muli",
+          size: "24px",
+          weight: "400",
+        },
+        {
+          role: "Link",
+          font: "Mulish, sans-serif",
+          size: "24px",
+          weight: "400",
+        },
+        {
+          role: "Button",
+          font: "Mulish, sans-serif",
+          size: "24px",
+          weight: "400",
+        },
+      ],
+      type: "IM Fell French Canon for expressive H1 display; Muli for H2 and paragraph text; Mulish for body defaults, links and buttons.",
+      components: [
+        "Editorial image blocks",
+        "Experience cards",
+        "Location and service panels",
+        "Experience detail sections",
+        "Enquiry actions",
+      ],
+      principles: [
+        "Atmosphere before density",
+        "Editorial pacing",
+        "Clear service distinctions",
+        "Warm, restrained contrast",
+      ],
+    },
+  },
+  carzato: {
+    persona: {
+      name: "The dealership decision-maker",
+      type: "Representative audience profile",
+      summary:
+        "A dealer principal or automotive retail lead assessing technology that could improve the digital car-buying journey.",
+      goals: [
+        "Understand the platform and its business value",
+        "See how the solution fits dealership operations",
+        "Request a relevant product demonstration",
+      ],
+      needs: [
+        "Plain-language feature explanations",
+        "Credible use cases and product context",
+        "A low-friction demo or enquiry route",
+      ],
+      friction: [
+        "Technical capabilities can sound abstract",
+        "Dealer and shopper perspectives can become mixed",
+        "The main conversion action can be lost among feature content",
+      ],
+    },
+    ia: {
+      intro:
+        "Keep the marketing site focused on the platform proposition, with clear routes for business buyers and shoppers to understand their part in the journey.",
+      groups: [
+        {
+          title: "Understand Carzato",
+          items: [
+            "Platform overview",
+            "How digital retail works",
+            "Value proposition",
+          ],
+        },
+        {
+          title: "Explore capabilities",
+          items: [
+            "Online retail experience",
+            "Lead generation",
+            "Pricing and dealership integration",
+          ],
+        },
+        {
+          title: "Convert",
+          items: ["Dealer / business information", "Demo request", "Contact"],
+        },
+      ],
+      journey:
+        "Homepage → Platform overview → Relevant capability → Business value → Demo request / contact",
+    },
+    approach: [
+      {
+        title: "Explain the product simply",
+        text: "Translate a technical automotive retail platform into clear capability-led content.",
+      },
+      {
+        title: "Prioritise the business audience",
+        text: "Make the value for dealers and automotive businesses easy to identify, while still explaining the shopper experience.",
+      },
+      {
+        title: "Design around conversion",
+        text: "Place demo and enquiry actions at natural points in the product story.",
+      },
+      {
+        title: "Build for the content team",
+        text: "Use reusable WordPress sections and editable page structures so the team can manage campaigns and updates.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. H1 was not found in the sampled DOM. The 46px Poppins style was reported on a paragraph element and is labelled accordingly rather than assumed to be an H1.",
+      palette: [
+        {
+          name: "Brand purple",
+          value: "#543D81",
+          use: "Computed button background",
+        },
+        {
+          name: "Link blue",
+          value: "#2EA3F2",
+          use: "Hyperlinks",
+        },
+        {
+          name: "Black",
+          value: "#000000",
+          use: "Large Poppins paragraph text",
+        },
+        {
+          name: "Grey",
+          value: "#666666",
+          use: "Default body text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "Page background, sampled H2 and button text",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: '"Open Sans", Helvetica, Arial, Lucida, sans-serif',
+          size: "16px",
+          weight: "500",
+        },
+        {
+          role: "H1 — main heading",
+          font: "Montserrat, Helvetica, Arial, Lucida, sans-serif",
+          size: "22px",
+          weight: "700",
+        },
+        {
+          role: "H2 — section heading",
+          font: "Montserrat, Helvetica, Arial, Lucida, sans-serif",
+          size: "18px",
+          weight: "700",
+        },
+        {
+          role: "Paragraph (sampled large text)",
+          font: "Poppins, Helvetica, Arial, Lucida, sans-serif",
+          size: "46px",
+          weight: "700",
+        },
+        {
+          role: "Link",
+          font: '"Open Sans", Helvetica, Arial, Lucida, sans-serif',
+          size: "16px",
+          weight: "500",
+        },
+        {
+          role: "Button",
+          font: "Roboto, Helvetica, Arial, Lucida, sans-serif",
+          size: "14px",
+          weight: "700",
+        },
+      ],
+      type: "Open Sans for body and links, Montserrat for section headings, Poppins for the sampled large paragraph style, and Roboto for buttons.",
+      components: [
+        "Capability cards",
+        "Feature sections",
+        "Process steps",
+        "Lead forms",
+        "Primary demo action",
+        "Reusable CMS content blocks",
+      ],
+      principles: [
+        "Business value first",
+        "Clear conversion hierarchy",
+        "Reusable content modules",
+        "Performance-conscious implementation",
+      ],
+    },
+  },
+  "raj-petro": {
+    persona: {
+      name: "The specification-led industrial buyer",
+      type: "Representative audience profile",
+      summary:
+        "A procurement, engineering or distribution professional sourcing a specialty lubricant for a defined application.",
+      goals: [
+        "Find the right product by industry or application",
+        "Check grades, specifications and supporting documents",
+        "Contact the correct regional or product team",
+      ],
+      needs: [
+        "Logical product taxonomy",
+        "Scannable technical data",
+        "Clear company credentials and contact routes",
+      ],
+      friction: [
+        "A large catalogue can be difficult to navigate",
+        "Internal product terminology may not match buyer language",
+        "Technical credibility is hard to assess when information is scattered",
+      ],
+    },
+    ia: {
+      intro:
+        "Provide two clear catalogue entry points—industry/application and product type—then connect both to consistent product detail and enquiry pages.",
+      groups: [
+        {
+          title: "Discover by need",
+          items: ["Industry", "Application", "Recommended product families"],
+        },
+        {
+          title: "Discover by product",
+          items: [
+            "Product categories",
+            "Grades and variants",
+            "Product detail",
+          ],
+        },
+        {
+          title: "Validate and connect",
+          items: [
+            "Specifications and downloads",
+            "Quality and company credentials",
+            "Contact / product enquiry",
+          ],
+        },
+      ],
+      journey:
+        "Industry or product type → Relevant category → Product detail → Specifications / downloads → Enquiry",
+    },
+    approach: [
+      {
+        title: "Organise around buyer language",
+        text: "Make industry, application and product type clear starting points instead of relying only on internal catalogue structures.",
+      },
+      {
+        title: "Make technical information scannable",
+        text: "Give specifications, applications and downloads predictable locations on product pages.",
+      },
+      {
+        title: "Reinforce trust",
+        text: "Use a confident corporate visual language and make company capabilities and credentials easy to find.",
+      },
+      {
+        title: "Keep the system extensible",
+        text: "Use consistent page structures and reusable components for a broad and evolving product range.",
+      },
+    ],
+    system: {
+      note: "Live-site reference captured from computed browser styles. The paragraph text is white at 90% opacity; the sample does not establish a separate accent colour.",
+      palette: [
+        {
+          name: "Near black",
+          value: "#0A0A0A",
+          use: "Body and heading text",
+        },
+        {
+          name: "White",
+          value: "#FFFFFF",
+          use: "Page background",
+        },
+        {
+          name: "White 90%",
+          value: "rgba(255, 255, 255, 0.9)",
+          use: "Paragraph text on dark surfaces",
+        },
+        {
+          name: "Slate grey",
+          value: "#374151",
+          use: "Computed link and button text",
+        },
+      ],
+      typography: [
+        {
+          role: "Body / default",
+          font: "Poppins, sans-serif",
+          size: "16px",
+          weight: "400",
+        },
+        {
+          role: "H1 — main heading",
+          font: "Poppins, sans-serif",
+          size: "72px",
+          weight: "700",
+        },
+        {
+          role: "H2 — section heading",
+          font: "Poppins, sans-serif",
+          size: "18px",
+          weight: "600",
+        },
+        {
+          role: "Paragraph",
+          font: "Poppins, sans-serif",
+          size: "18px",
+          weight: "400",
+        },
+        {
+          role: "Link",
+          font: "Poppins, sans-serif",
+          size: "16px",
+          weight: "400",
+        },
+        {
+          role: "Button",
+          font: "Poppins, sans-serif",
+          size: "16px",
+          weight: "400",
+        },
+      ],
+      type: "Poppins throughout the sampled interface, with a 72px bold H1, 18px semibold H2 and regular-weight supporting text.",
+      components: [
+        "Industry navigation",
+        "Product category cards",
+        "Product data tables",
+        "Download links",
+        "Credential panels",
+        "Enquiry forms",
+      ],
+      principles: [
+        "Findability over decoration",
+        "Consistent technical structure",
+        "Trust through clarity",
+        "Scalable catalogue patterns",
+      ],
+    },
+  },
+};
+
+/* ============================================================
+   CASE STUDY ENHANCEMENTS
+   Strategic framing and rationale reconstructed from the
+   project descriptions and representative audience needs.
+   Outcomes are qualitative design intentions, not measured KPIs.
+============================================================ */
+export const caseStudyEnhancements = {
+  "chrysler-pacifica": {
+    evidenceNote:
+      "Audience needs and pain points are representative hypotheses based on the vehicle-shopping context and the project scope; validate with research before presenting them as interview findings.",
+    problem:
+      "A family vehicle purchase involves many connected questions—space, safety, comfort, trim differences, ownership costs and dealer availability. If these details are spread across disconnected pages, shoppers have to work harder to build confidence.",
+    objectives: [
+      "Help families understand the Pacifica proposition quickly",
+      "Make features and trim differences easier to scan",
+      "Connect product research to build-and-price, offers and dealer support",
+    ],
+    insights: [
+      "Family buyers evaluate the vehicle as a system for everyday life, not as a list of isolated features",
+      "High-consideration purchases require repeated, non-linear visits",
+      "The path from inspiration to practical next steps must remain visible",
+    ],
+    decisions: [
+      {
+        title: "Lifestyle-led storytelling before specification",
+        rationale:
+          "Lead with vehicle imagery and real-use benefits, then reveal supporting details. This helps shoppers understand why a feature matters before comparing its technical attributes.",
+      },
+      {
+        title: "A predictable structure for trim and feature evaluation",
+        rationale:
+          "Keep comparable information in consistent locations so visitors can move between variants without relearning the page structure.",
+      },
+      {
+        title: "Action points close to decision content",
+        rationale:
+          "Place build-and-price, offers and dealer routes near relevant product information, reducing the gap between evaluation and action.",
+      },
+    ],
+    responsive: [
+      "Keep key vehicle facts and primary actions easy to reach on smaller screens",
+      "Use responsive image handling so large automotive media does not overwhelm mobile browsing",
+      "Stack comparison and feature content into clear, readable sequences",
+    ],
+    outcome:
+      "The intended experience is a more confident research journey: understand the vehicle, evaluate the right configuration and move naturally toward a dealer or purchase conversation. No conversion or usability metrics are claimed.",
+  },
+  beyerdynamic: {
+    evidenceNote:
+      "Audience groups and friction points are representative profiles inferred from the product categories and specialist audio context; they are not presented as validated interview findings.",
+    problem:
+      "A global audio catalogue serves very different audiences—from studio engineers and performers to everyday listeners and business teams. A single undifferentiated browsing path can make relevant products and technical information harder to find.",
+    objectives: [
+      "Create clear entry points for distinct audio audiences",
+      "Make product categories and technical details easier to explore",
+      "Maintain a consistent experience across a broad catalogue",
+    ],
+    insights: [
+      "The same product attribute can matter differently to a musician, engineer or consumer",
+      "Technical specifications are essential evidence, but need a scannable hierarchy",
+      "Brand heritage and product performance should reinforce one another",
+    ],
+    decisions: [
+      {
+        title: "Audience and category as parallel navigation paths",
+        rationale:
+          "Let visitors start from the work they do or the product they need. This supports different mental models without splitting the brand into disconnected experiences.",
+      },
+      {
+        title: "Product storytelling paired with technical proof",
+        rationale:
+          "Use strong product imagery to create interest, then make specifications and practical details easy to scan for informed evaluation.",
+      },
+      {
+        title: "Reusable catalogue page patterns",
+        rationale:
+          "Apply consistent structures to category, listing and product-detail pages so a large range remains predictable as it grows.",
+      },
+    ],
+    responsive: [
+      "Preserve category and audience navigation in compact mobile patterns",
+      "Prioritise the most decision-relevant specifications before secondary detail",
+      "Keep product imagery, variant information and support links usable across screen sizes",
+    ],
+    outcome:
+      "The intended result is a catalogue that feels easier to navigate for different audio audiences while retaining a precise, product-led brand experience. No sales or engagement lift is claimed.",
+  },
+  "symphony-air-cooler": {
+    evidenceNote:
+      "The audience needs and insights are representative hypotheses drawn from the range of home, commercial and industrial cooling products; they should not be described as user-tested findings.",
+    problem:
+      "A broad cooling portfolio can be difficult to navigate when visitors must understand product families and technical specifications before knowing which models suit their space.",
+    objectives: [
+      "Help visitors start with their cooling context",
+      "Translate product specifications into useful buying information",
+      "Make model evaluation consistent across the catalogue",
+    ],
+    insights: [
+      "Room size and usage context are often more intuitive starting points than internal product names",
+      "Specifications become more useful when presented in comparable formats",
+      "Home and industrial buyers need different levels and types of information",
+    ],
+    decisions: [
+      {
+        title: "Start discovery with the space or use case",
+        rationale:
+          "Organise the first step around home, office or industrial needs. This reduces the need for visitors to understand the catalogue taxonomy upfront.",
+      },
+      {
+        title: "Turn specifications into decision support",
+        rationale:
+          "Give capacity, coverage and feature information a consistent hierarchy so visitors can compare models with less cognitive effort.",
+      },
+      {
+        title: "Build repeatable product and category modules",
+        rationale:
+          "Use common card, filter and detail patterns to keep the experience coherent across a wide and evolving product range.",
+      },
+    ],
+    responsive: [
+      "Keep category choices and key product attributes visible on mobile",
+      "Use stacked specification groups instead of dense desktop tables where needed",
+      "Maintain clear enquiry or purchase actions near product information",
+    ],
+    outcome:
+      "The intended experience is a clearer route from cooling need to suitable product, with more consistent information for evaluating models. No measured reduction in decision time is claimed.",
+  },
+  soulinaire: {
+    evidenceNote:
+      "The audience profile and journey are representative of premium catering and hospitality enquiries. They are strategic design assumptions unless supported by documented customer research.",
+    problem:
+      "Premium hospitality is experiential and often bespoke. A website that relies only on generic service descriptions may not communicate atmosphere, quality or the range of occasions the brand can support.",
+    objectives: [
+      "Communicate the brand's premium character through the visual experience",
+      "Help visitors understand services and experience formats",
+      "Make it easy to begin a tailored enquiry",
+    ],
+    insights: [
+      "Visitors need to imagine the experience before they enquire",
+      "Editorial imagery and concise storytelling can communicate quality more effectively than dense copy",
+      "Different occasions require clear service distinctions and a personal next step",
+    ],
+    decisions: [
+      {
+        title: "Lead with atmosphere and editorial imagery",
+        rationale:
+          "Give photography and expressive typography room to communicate the emotional quality of the experience before visitors reach detailed service information.",
+      },
+      {
+        title: "Separate experiences into clear content pathways",
+        rationale:
+          "Organise offerings so private hosts and corporate planners can identify the most relevant service without reading every section.",
+      },
+      {
+        title: "Keep the enquiry path visible but considered",
+        rationale:
+          "Use clear contact prompts at natural moments in the story, preserving a premium tone without making the interface feel overly transactional.",
+      },
+    ],
+    responsive: [
+      "Retain the visual impact of imagery while controlling crop and load behaviour",
+      "Reflow editorial layouts into a comfortable single-column reading rhythm",
+      "Keep service details and enquiry actions accessible without crowding the mobile viewport",
+    ],
+    outcome:
+      "The intended experience is a more distinctive brand presentation that helps visitors understand the offer and take a confident first step toward a bespoke conversation. No booking or enquiry uplift is claimed.",
+  },
+  carzato: {
+    evidenceNote:
+      "The buyer profile and friction points are representative B2B assumptions based on the platform's dealership focus; they are not claims of validated stakeholder or customer research.",
+    problem:
+      "Automotive retail technology can be difficult to explain when platform capabilities, dealership value and the shopper-facing experience are mixed together. Business visitors need to understand the proposition and know what to do next.",
+    objectives: [
+      "Explain the platform in clear business language",
+      "Connect capabilities to dealership needs and value",
+      "Create a focused path to a demo or business enquiry",
+    ],
+    insights: [
+      "Dealership decision-makers need to understand operational relevance, not just feature names",
+      "The shopper experience is important context but should not obscure the B2B proposition",
+      "A clear demo route is a natural next step for a considered business purchase",
+    ],
+    decisions: [
+      {
+        title: "Explain outcomes before technical detail",
+        rationale:
+          "Frame capabilities around the dealership problem they address, then provide supporting feature information for visitors who want depth.",
+      },
+      {
+        title: "Separate dealer and shopper perspectives",
+        rationale:
+          "Make the primary business audience clear while using the shopper journey to demonstrate how the platform works in practice.",
+      },
+      {
+        title: "Place demo actions at moments of intent",
+        rationale:
+          "Repeat a consistent demo or contact action after the proposition and key capabilities have been explained, rather than relying on a single generic CTA.",
+      },
+    ],
+    responsive: [
+      "Keep the platform proposition and demo action prominent on narrow screens",
+      "Convert multi-column feature explanations into scannable vertical sections",
+      "Ensure forms and contact controls remain comfortable to use on touch devices",
+    ],
+    outcome:
+      "The intended experience is a clearer B2B product story that helps dealership teams understand the platform and move toward a relevant conversation. No lead-generation figures are claimed.",
+  },
+  "raj-petro": {
+    evidenceNote:
+      "The buyer profile and catalogue insights are representative hypotheses based on the industrial product range and the project description. Stakeholder conversations are mentioned in the project narrative; do not add interview counts or findings unless records are available.",
+    problem:
+      "Industrial buyers often arrive with a specific industry, application or technical requirement. A catalogue organised only around internal product naming can make it difficult to identify a suitable product and verify its fit.",
+    objectives: [
+      "Create more than one intuitive route into the catalogue",
+      "Make applications, specifications and supporting documents easy to locate",
+      "Connect product evaluation to the correct enquiry team",
+    ],
+    insights: [
+      "Buyers may know the application before they know the product name",
+      "Technical information and documentation are part of the trust-building process",
+      "A large catalogue needs consistent structures to remain understandable as it expands",
+    ],
+    decisions: [
+      {
+        title: "Organise discovery around industry and application",
+        rationale:
+          "Offer need-led entry points alongside product categories so visitors can browse using the language of their work.",
+      },
+      {
+        title: "Standardise product information",
+        rationale:
+          "Give applications, grades, specifications and downloads predictable locations, making technical evaluation easier across product families.",
+      },
+      {
+        title: "Connect proof to the enquiry path",
+        rationale:
+          "Place company credentials and contact routes alongside relevant product information so visitors can validate capability and reach the right team.",
+      },
+    ],
+    responsive: [
+      "Keep catalogue entry points clear in compact navigation",
+      "Present technical attributes in readable stacked groups on mobile",
+      "Make downloadable documents and enquiry actions easy to tap and identify",
+    ],
+    outcome:
+      "The intended experience is a more navigable B2B catalogue that supports product discovery, technical evaluation and enquiry. No lead or revenue improvement is claimed.",
+  },
+};
+
 export default projects;
