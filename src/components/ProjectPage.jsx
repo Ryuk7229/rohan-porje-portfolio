@@ -4,6 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { getProjectBySlug, getAllProjects } from "../data/projects";
 
 import "./ProjectPage.css";
+import ProjectUxSections from "./ProjectUxSections";
 
 const ProjectPage = () => {
   const { slug } = useParams();
@@ -258,6 +259,8 @@ const ProjectPage = () => {
           ))}
         </section>
       )}
+
+      <ProjectUxSections slug={project.slug} />
 
       {/* =====================================================
           SERVICES
